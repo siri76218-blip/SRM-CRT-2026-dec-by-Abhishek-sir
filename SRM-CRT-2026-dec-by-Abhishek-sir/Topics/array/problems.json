@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:12:18.714Z",
+  "updatedAt": "2026-12-11T18:13:10.904Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0485-max-consecutive-ones/0485-max-consecutive-ones.java",
           "sha": "be0c366920df8e41bd849cbec8987ad240d5af79",
           "lastSyncedAt": "2026-12-11T18:12:18.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0904-fruit-into-baskets.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/0904-fruit-into-baskets.java",
+          "sha": "47a664560af6ae20797bf0a83796a3573c96f047",
+          "lastSyncedAt": "2026-12-11T18:13:10.904Z"
         }
       ]
     }
