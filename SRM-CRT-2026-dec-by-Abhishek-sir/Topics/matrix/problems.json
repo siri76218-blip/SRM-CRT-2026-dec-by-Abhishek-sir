@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-12-11T18:17:08.531Z",
+  "problems": [
+    {
+      "frontendId": "74",
+      "title": "Search a 2D Matrix",
+      "slug": "search-a-2d-matrix",
+      "problemName": "0074-search-a-2d-matrix",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0074-search-a-2d-matrix/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0074-search-a-2d-matrix/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0074-search-a-2d-matrix.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
+          "sha": "26e5e98276ecdc52400fd1ec502629da9b0a8723",
+          "lastSyncedAt": "2026-12-11T18:17:08.531Z"
+        }
+      ]
+    }
+  ]
+}
