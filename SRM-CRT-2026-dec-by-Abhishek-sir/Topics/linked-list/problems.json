@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T18:06:04.164Z",
+  "updatedAt": "2026-12-11T18:06:45.524Z",
   "problems": [
     {
       "frontendId": "19",
@@ -23,7 +23,7 @@
           "filename": "0019-remove-nth-node-from-end-of-list.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "ce2014dab3568bd71bf273fdae89db3c6d665a6c",
-          "lastSyncedAt": "2026-12-11T18:06:04.164Z"
+          "lastSyncedAt": "2026-12-11T18:06:45.524Z"
         }
       ]
     }
