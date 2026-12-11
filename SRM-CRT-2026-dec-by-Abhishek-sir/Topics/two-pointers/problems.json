@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:12:45.259Z",
+  "updatedAt": "2026-12-11T18:12:53.136Z",
   "problems": [
     {
       "frontendId": "19",
@@ -103,7 +103,7 @@
           "filename": "0392-is-subsequence.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/0392-is-subsequence.java",
           "sha": "bfb368fb5f8367f565c19e64ade9101f474a1792",
-          "lastSyncedAt": "2026-12-11T18:07:53.042Z"
+          "lastSyncedAt": "2026-12-11T18:12:53.136Z"
         }
       ]
     },
