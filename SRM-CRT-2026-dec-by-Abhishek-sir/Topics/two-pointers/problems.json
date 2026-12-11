@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:18:52.639Z",
+  "updatedAt": "2026-12-11T18:19:16.367Z",
   "problems": [
     {
       "frontendId": "11",
@@ -84,6 +84,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/0075-sort-colors.java",
           "sha": "3da19d526c3970dd5df5222f64acf3bd206f260d",
           "lastSyncedAt": "2026-12-11T18:14:42.737Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "88",
+      "title": "Merge Sorted Array",
+      "slug": "merge-sorted-array",
+      "problemName": "0088-merge-sorted-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-sorted-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0088-merge-sorted-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0088-merge-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0088-merge-sorted-array.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0088-merge-sorted-array/0088-merge-sorted-array.cpp",
+          "sha": "f43c2bb94296df67efbae6ca666706b4a5cf29b4",
+          "lastSyncedAt": "2026-12-11T18:19:16.367Z"
         }
       ]
     },
