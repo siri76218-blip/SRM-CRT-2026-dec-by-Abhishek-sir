@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:06:54.306Z",
+  "updatedAt": "2026-12-11T18:12:04.657Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0033-search-in-rotated-sorted-array.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
-          "lastSyncedAt": "2026-12-11T18:06:36.841Z"
+          "lastSyncedAt": "2026-12-11T18:12:04.657Z"
         }
       ]
     },
