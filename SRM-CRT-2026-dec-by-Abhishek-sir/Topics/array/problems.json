@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:18:47.370Z",
+  "updatedAt": "2026-12-11T18:18:52.639Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0011-container-with-most-water/0011-container-with-most-water.cpp",
           "sha": "473f9ad8513ac7155752d8acb7d8f9f5c8f1bd10",
           "lastSyncedAt": "2026-12-11T18:17:50.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0027-remove-element.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/0027-remove-element.cpp",
+          "sha": "ca66bdeb2b9f7721d33a640d58cc91d06d857d4c",
+          "lastSyncedAt": "2026-12-11T18:18:52.639Z"
         }
       ]
     },
