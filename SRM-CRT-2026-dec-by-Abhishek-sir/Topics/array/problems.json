@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:17:50.538Z",
+  "updatedAt": "2026-12-11T18:18:00.817Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0162-find-peak-element/0162-find-peak-element.java",
           "sha": "c7ff7d3d1ffd455f2e1df7eb0b6a2abc7a619af2",
           "lastSyncedAt": "2026-12-11T18:16:31.866Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "167",
+      "title": "Two Sum II - Input Array Is Sorted",
+      "slug": "two-sum-ii-input-array-is-sorted",
+      "problemName": "0167-two-sum-ii-input-array-is-sorted",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0167-two-sum-ii-input-array-is-sorted/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0167-two-sum-ii-input-array-is-sorted/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
+          "sha": "e557b913f158dff1cf30244fe8c88b007b7c4a40",
+          "lastSyncedAt": "2026-12-11T18:18:00.817Z"
         }
       ]
     },
