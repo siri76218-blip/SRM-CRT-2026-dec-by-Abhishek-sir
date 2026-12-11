@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T18:19:16.367Z",
+  "updatedAt": "2026-12-11T18:19:40.313Z",
   "problems": [
     {
       "frontendId": "49",
@@ -164,6 +164,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
           "sha": "36353005bd6b372d80785bf94b5f0e77c99f9f1e",
           "lastSyncedAt": "2026-12-11T18:15:33.210Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1365",
+      "title": "How Many Numbers Are Smaller Than the Current Number",
+      "slug": "how-many-numbers-are-smaller-than-the-current-number",
+      "problemName": "1365-how-many-numbers-are-smaller-than-the-current-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1365-how-many-numbers-are-smaller-than-the-current-number/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1365-how-many-numbers-are-smaller-than-the-current-number/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1365-how-many-numbers-are-smaller-than-the-current-number.py",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.py",
+          "sha": "6888e2bc1397eda40bcc21a4b001184fbdde85fc",
+          "lastSyncedAt": "2026-12-11T18:19:40.313Z"
         }
       ]
     }
