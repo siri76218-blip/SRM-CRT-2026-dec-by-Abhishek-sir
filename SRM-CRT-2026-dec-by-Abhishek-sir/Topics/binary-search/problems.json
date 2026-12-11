@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T18:16:39.083Z",
+  "updatedAt": "2026-12-11T18:16:47.574Z",
   "problems": [
     {
       "frontendId": "33",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
           "lastSyncedAt": "2026-12-11T18:12:04.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "34",
+      "title": "Find First and Last Position of Element in Sorted Array",
+      "slug": "find-first-and-last-position-of-element-in-sorted-array",
+      "problemName": "0034-find-first-and-last-position-of-element-in-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0034-find-first-and-last-position-of-element-in-sorted-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0034-find-first-and-last-position-of-element-in-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0034-find-first-and-last-position-of-element-in-sorted-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.java",
+          "sha": "7f0be8cd35b7758935afc2c1fab309c5123183e7",
+          "lastSyncedAt": "2026-12-11T18:16:47.574Z"
         }
       ]
     },
