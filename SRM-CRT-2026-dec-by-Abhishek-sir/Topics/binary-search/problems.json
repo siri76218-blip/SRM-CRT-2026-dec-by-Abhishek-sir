@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T18:17:08.531Z",
+  "updatedAt": "2026-12-11T18:17:19.170Z",
   "problems": [
     {
       "frontendId": "33",
@@ -124,6 +124,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "8f756d6da6ff56adbe82425d3bd7ef6d5687618e",
           "lastSyncedAt": "2026-12-11T18:17:01.119Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0704-binary-search/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0704-binary-search/0704-binary-search.java",
+          "sha": "16c67ebc3127fc9cd2a38893939e9c0dbf66111b",
+          "lastSyncedAt": "2026-12-11T18:17:19.170Z"
         }
       ]
     },
