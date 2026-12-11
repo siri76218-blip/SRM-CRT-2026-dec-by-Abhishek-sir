@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T18:18:09.867Z",
+  "updatedAt": "2026-12-11T18:19:59.380Z",
   "problems": [
     {
       "frontendId": "20",
@@ -104,6 +104,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/0392-is-subsequence.java",
           "sha": "bfb368fb5f8367f565c19e64ade9101f474a1792",
           "lastSyncedAt": "2026-12-11T18:12:53.136Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "412",
+      "title": "Fizz Buzz",
+      "slug": "fizz-buzz",
+      "problemName": "0412-fizz-buzz",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/fizz-buzz/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0412-fizz-buzz/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0412-fizz-buzz/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0412-fizz-buzz.py",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0412-fizz-buzz/0412-fizz-buzz.py",
+          "sha": "3cf9a809cbae0dc4df0a451eb8b01fb55f5a4555",
+          "lastSyncedAt": "2026-12-11T18:19:59.380Z"
         }
       ]
     },
