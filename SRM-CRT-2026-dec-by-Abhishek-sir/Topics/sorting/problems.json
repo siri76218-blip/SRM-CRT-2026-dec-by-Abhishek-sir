@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T18:15:08.734Z",
+  "updatedAt": "2026-12-11T18:15:33.210Z",
   "problems": [
     {
       "frontendId": "75",
@@ -84,6 +84,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/0268-missing-number.java",
           "sha": "5bcd724be3bd8f133173a559d8f33c120b200191",
           "lastSyncedAt": "2026-12-11T18:13:49.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "347",
+      "title": "Top K Frequent Elements",
+      "slug": "top-k-frequent-elements",
+      "problemName": "0347-top-k-frequent-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-elements/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0347-top-k-frequent-elements/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0347-top-k-frequent-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0347-top-k-frequent-elements.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0347-top-k-frequent-elements/0347-top-k-frequent-elements.java",
+          "sha": "36353005bd6b372d80785bf94b5f0e77c99f9f1e",
+          "lastSyncedAt": "2026-12-11T18:15:33.210Z"
         }
       ]
     }
