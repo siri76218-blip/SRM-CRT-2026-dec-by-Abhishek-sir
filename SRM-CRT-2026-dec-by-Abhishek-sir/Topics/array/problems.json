@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:13:23.402Z",
+  "updatedAt": "2026-12-11T18:13:31.943Z",
   "problems": [
     {
       "frontendId": "1",
@@ -84,6 +84,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0485-max-consecutive-ones/0485-max-consecutive-ones.java",
           "sha": "be0c366920df8e41bd849cbec8987ad240d5af79",
           "lastSyncedAt": "2026-12-11T18:12:18.714Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "643",
+      "title": "Maximum Average Subarray I",
+      "slug": "maximum-average-subarray-i",
+      "problemName": "0643-maximum-average-subarray-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-average-subarray-i/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0643-maximum-average-subarray-i/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0643-maximum-average-subarray-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0643-maximum-average-subarray-i.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
+          "sha": "fdfb0ed03e60e0738d3a78ca23951980b05195b2",
+          "lastSyncedAt": "2026-12-11T18:13:31.943Z"
         }
       ]
     },
