@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T18:15:08.734Z",
+  "updatedAt": "2026-12-11T18:15:24.229Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/0268-missing-number.java",
           "sha": "5bcd724be3bd8f133173a559d8f33c120b200191",
           "lastSyncedAt": "2026-12-11T18:13:49.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "560",
+      "title": "Subarray Sum Equals K",
+      "slug": "subarray-sum-equals-k",
+      "problemName": "0560-subarray-sum-equals-k",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subarray-sum-equals-k/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0560-subarray-sum-equals-k/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0560-subarray-sum-equals-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0560-subarray-sum-equals-k.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
+          "sha": "969d40b1768e3e2a58775d3166671e4b4212c34c",
+          "lastSyncedAt": "2026-12-11T18:15:24.229Z"
         }
       ]
     },
