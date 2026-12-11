@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:06:59.516Z",
+  "updatedAt": "2026-12-11T18:07:07.774Z",
   "problems": [
     {
       "frontendId": "19",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "c4de57c0a5d6e8ab721eae8588537716a099560e",
           "lastSyncedAt": "2026-12-11T18:06:59.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2095",
+      "title": "Delete the Middle Node of a Linked List",
+      "slug": "delete-the-middle-node-of-a-linked-list",
+      "problemName": "2095-delete-the-middle-node-of-a-linked-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/2095-delete-the-middle-node-of-a-linked-list/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/2095-delete-the-middle-node-of-a-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2095-delete-the-middle-node-of-a-linked-list.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
+          "sha": "8bafff31365c9d2be2cb8e7454f0bcf4e2c191b0",
+          "lastSyncedAt": "2026-12-11T18:07:07.774Z"
         }
       ]
     }
