@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:18:28.905Z",
+  "updatedAt": "2026-12-11T18:18:36.297Z",
   "problems": [
     {
       "frontendId": "1",
@@ -364,6 +364,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0283-move-zeroes/0283-move-zeroes.java",
           "sha": "ac7c47f4aa13b9ec90ec6bafc35a72d59d1c3868",
           "lastSyncedAt": "2026-12-11T18:15:17.678Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "303",
+      "title": "Range Sum Query - Immutable",
+      "slug": "range-sum-query-immutable",
+      "problemName": "0303-range-sum-query-immutable",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/range-sum-query-immutable/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0303-range-sum-query-immutable/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0303-range-sum-query-immutable/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0303-range-sum-query-immutable.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0303-range-sum-query-immutable/0303-range-sum-query-immutable.cpp",
+          "sha": "45e7df05f1222e01246b3e059362caf35df1a4a6",
+          "lastSyncedAt": "2026-12-11T18:18:36.297Z"
         }
       ]
     },
