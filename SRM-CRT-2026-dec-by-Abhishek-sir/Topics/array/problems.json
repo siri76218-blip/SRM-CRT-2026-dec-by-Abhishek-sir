@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:14:42.737Z",
+  "updatedAt": "2026-12-11T18:14:59.074Z",
   "problems": [
     {
       "frontendId": "1",
@@ -124,6 +124,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
           "sha": "fd6fc42522ac5b1d0e056a246dd728917ff45a50",
           "lastSyncedAt": "2026-12-11T18:13:23.402Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0238-product-of-array-except-self/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0238-product-of-array-except-self.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0238-product-of-array-except-self/0238-product-of-array-except-self.java",
+          "sha": "e0f8eab355eb29b56bc0ae89c2a0c8756f62ad96",
+          "lastSyncedAt": "2026-12-11T18:14:59.074Z"
         }
       ]
     },
