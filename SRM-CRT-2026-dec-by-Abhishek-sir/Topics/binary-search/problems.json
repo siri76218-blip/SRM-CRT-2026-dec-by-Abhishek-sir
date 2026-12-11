@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T18:16:15.995Z",
+  "updatedAt": "2026-12-11T18:16:31.866Z",
   "problems": [
     {
       "frontendId": "33",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
           "lastSyncedAt": "2026-12-11T18:12:04.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "162",
+      "title": "Find Peak Element",
+      "slug": "find-peak-element",
+      "problemName": "0162-find-peak-element",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-peak-element/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0162-find-peak-element/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0162-find-peak-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0162-find-peak-element.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0162-find-peak-element/0162-find-peak-element.java",
+          "sha": "c7ff7d3d1ffd455f2e1df7eb0b6a2abc7a619af2",
+          "lastSyncedAt": "2026-12-11T18:16:31.866Z"
         }
       ]
     },
