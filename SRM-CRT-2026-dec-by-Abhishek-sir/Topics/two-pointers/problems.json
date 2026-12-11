@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:18:00.817Z",
+  "updatedAt": "2026-12-11T18:18:09.867Z",
   "problems": [
     {
       "frontendId": "11",
@@ -64,6 +64,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/0075-sort-colors.java",
           "sha": "3da19d526c3970dd5df5222f64acf3bd206f260d",
           "lastSyncedAt": "2026-12-11T18:14:42.737Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "125",
+      "title": "Valid Palindrome",
+      "slug": "valid-palindrome",
+      "problemName": "0125-valid-palindrome",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-palindrome/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0125-valid-palindrome/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0125-valid-palindrome/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0125-valid-palindrome.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0125-valid-palindrome/0125-valid-palindrome.cpp",
+          "sha": "44d5da311a44a7e25942b51bf2ca1ef4e79e67bd",
+          "lastSyncedAt": "2026-12-11T18:18:09.867Z"
         }
       ]
     },
