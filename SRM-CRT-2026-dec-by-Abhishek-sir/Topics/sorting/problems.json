@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-11T18:15:55.827Z",
+  "updatedAt": "2026-12-11T18:16:06.847Z",
   "problems": [
     {
       "frontendId": "49",
@@ -84,6 +84,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0217-contains-duplicate/0217-contains-duplicate.java",
           "sha": "fd6bb64b18e68b4d1356e2e793b7b3eebc7eb2d8",
           "lastSyncedAt": "2026-12-11T18:15:08.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0242-valid-anagram/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "ff7bee01144b8c3c9b5dd22437cff31ef5fb318f",
+          "lastSyncedAt": "2026-12-11T18:16:06.847Z"
         }
       ]
     },
