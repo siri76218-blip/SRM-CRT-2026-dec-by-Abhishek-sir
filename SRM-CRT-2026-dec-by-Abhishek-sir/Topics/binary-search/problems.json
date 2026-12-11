@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T18:13:49.357Z",
+  "updatedAt": "2026-12-11T18:16:15.995Z",
   "problems": [
     {
       "frontendId": "33",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/0268-missing-number.java",
           "sha": "5bcd724be3bd8f133173a559d8f33c120b200191",
           "lastSyncedAt": "2026-12-11T18:13:49.357Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1095",
+      "title": "Find in Mountain Array",
+      "slug": "find-in-mountain-array",
+      "problemName": "1095-find-in-mountain-array",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/find-in-mountain-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1095-find-in-mountain-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1095-find-in-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1095-find-in-mountain-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1095-find-in-mountain-array/1095-find-in-mountain-array.java",
+          "sha": "2a8a415d2f3ad366b20ef462a23c186267d18094",
+          "lastSyncedAt": "2026-12-11T18:16:15.995Z"
         }
       ]
     }
