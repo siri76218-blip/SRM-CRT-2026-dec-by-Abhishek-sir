@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:18:52.639Z",
+  "updatedAt": "2026-12-11T18:18:59.943Z",
   "problems": [
     {
       "frontendId": "1",
@@ -184,6 +184,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/0075-sort-colors.java",
           "sha": "3da19d526c3970dd5df5222f64acf3bd206f260d",
           "lastSyncedAt": "2026-12-11T18:14:42.737Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "121",
+      "title": "Best Time to Buy and Sell Stock",
+      "slug": "best-time-to-buy-and-sell-stock",
+      "problemName": "0121-best-time-to-buy-and-sell-stock",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0121-best-time-to-buy-and-sell-stock.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
+          "sha": "d5b1b15fb5e6f3d113f39d8b88302f329c505a06",
+          "lastSyncedAt": "2026-12-11T18:18:59.943Z"
         }
       ]
     },
