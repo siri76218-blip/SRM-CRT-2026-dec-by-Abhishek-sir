@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "two-pointers",
+    "name": "Two Pointers",
+    "tagId": "9"
+  },
+  "updatedAt": "2026-12-11T18:06:45.524Z",
+  "problems": [
+    {
+      "frontendId": "19",
+      "title": "Remove Nth Node From End of List",
+      "slug": "remove-nth-node-from-end-of-list",
+      "problemName": "0019-remove-nth-node-from-end-of-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-nth-node-from-end-of-list/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0019-remove-nth-node-from-end-of-list.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
+          "sha": "ce2014dab3568bd71bf273fdae89db3c6d665a6c",
+          "lastSyncedAt": "2026-12-11T18:06:45.524Z"
+        }
+      ]
+    }
+  ]
+}
