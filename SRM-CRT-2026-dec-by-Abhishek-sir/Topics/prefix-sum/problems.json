@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-11T18:15:24.229Z",
+  "updatedAt": "2026-12-11T18:18:28.905Z",
   "problems": [
     {
       "frontendId": "238",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "969d40b1768e3e2a58775d3166671e4b4212c34c",
           "lastSyncedAt": "2026-12-11T18:15:24.229Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "724",
+      "title": "Find Pivot Index",
+      "slug": "find-pivot-index",
+      "problemName": "0724-find-pivot-index",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-pivot-index/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0724-find-pivot-index/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0724-find-pivot-index/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0724-find-pivot-index.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0724-find-pivot-index/0724-find-pivot-index.cpp",
+          "sha": "b4095567a7467b27f66eb00cd5ce8d97b11ea08d",
+          "lastSyncedAt": "2026-12-11T18:18:28.905Z"
         }
       ]
     }
