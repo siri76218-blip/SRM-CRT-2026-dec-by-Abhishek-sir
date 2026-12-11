@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:16:31.866Z",
+  "updatedAt": "2026-12-11T18:16:39.083Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0643-maximum-average-subarray-i/0643-maximum-average-subarray-i.java",
           "sha": "fdfb0ed03e60e0738d3a78ca23951980b05195b2",
           "lastSyncedAt": "2026-12-11T18:13:31.943Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "852",
+      "title": "Peak Index in a Mountain Array",
+      "slug": "peak-index-in-a-mountain-array",
+      "problemName": "0852-peak-index-in-a-mountain-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/peak-index-in-a-mountain-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0852-peak-index-in-a-mountain-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0852-peak-index-in-a-mountain-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0852-peak-index-in-a-mountain-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0852-peak-index-in-a-mountain-array/0852-peak-index-in-a-mountain-array.java",
+          "sha": "ec19ee4905969e52e014e748e4f8ed28f5aa4c6d",
+          "lastSyncedAt": "2026-12-11T18:16:39.083Z"
         }
       ]
     },
