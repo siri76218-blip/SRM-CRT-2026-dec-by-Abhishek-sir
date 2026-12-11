@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bubble-sort",
+    "name": "Bubble Sort",
+    "tagId": "79848"
+  },
+  "updatedAt": "2026-12-11T18:14:42.737Z",
+  "problems": [
+    {
+      "frontendId": "75",
+      "title": "Sort Colors",
+      "slug": "sort-colors",
+      "problemName": "0075-sort-colors",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-colors/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0075-sort-colors.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/0075-sort-colors.java",
+          "sha": "3da19d526c3970dd5df5222f64acf3bd206f260d",
+          "lastSyncedAt": "2026-12-11T18:14:42.737Z"
+        }
+      ]
+    }
+  ]
+}
