@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2026-12-11T18:13:49.357Z",
+  "problems": [
+    {
+      "frontendId": "268",
+      "title": "Missing Number",
+      "slug": "missing-number",
+      "problemName": "0268-missing-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/missing-number/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0268-missing-number.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0268-missing-number/0268-missing-number.java",
+          "sha": "5bcd724be3bd8f133173a559d8f33c120b200191",
+          "lastSyncedAt": "2026-12-11T18:13:49.357Z"
+        }
+      ]
+    }
+  ]
+}
