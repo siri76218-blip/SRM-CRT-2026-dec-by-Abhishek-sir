@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T18:19:26.269Z",
+  "updatedAt": "2026-12-11T18:19:53.471Z",
   "problems": [
     {
       "frontendId": "189",
@@ -64,6 +64,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1295-find-numbers-with-even-number-of-digits/1295-find-numbers-with-even-number-of-digits.java",
           "sha": "09ef93a849008ca67a3c7546be28dbafe21eaee1",
           "lastSyncedAt": "2026-12-11T18:17:33.444Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1523",
+      "title": "Count Odd Numbers in an Interval Range",
+      "slug": "count-odd-numbers-in-an-interval-range",
+      "problemName": "1523-count-odd-numbers-in-an-interval-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1523-count-odd-numbers-in-an-interval-range/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1523-count-odd-numbers-in-an-interval-range/README.md",
+      "solutions": [
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "1523-count-odd-numbers-in-an-interval-range.py",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.py",
+          "sha": "55debaca79efbca0104c077d7d69277edc11a036",
+          "lastSyncedAt": "2026-12-11T18:19:53.471Z"
         }
       ]
     },
