@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-11T18:17:33.444Z",
+  "updatedAt": "2026-12-11T18:17:41.106Z",
   "problems": [
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0189-rotate-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0189-rotate-array/0189-rotate-array.java",
+          "sha": "6884f8e36435c86b5d0d00daf2c00ca45d809bb5",
+          "lastSyncedAt": "2026-12-11T18:17:41.106Z"
+        }
+      ]
+    },
     {
       "frontendId": "268",
       "title": "Missing Number",
