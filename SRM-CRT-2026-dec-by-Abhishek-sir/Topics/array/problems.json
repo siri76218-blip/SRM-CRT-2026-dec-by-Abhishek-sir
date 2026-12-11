@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:18:59.943Z",
+  "updatedAt": "2026-12-11T18:19:07.892Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "b0f11dcf73af5e7c9833be9efeb2294bc00e1293",
           "lastSyncedAt": "2026-12-11T18:13:38.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "136",
+      "title": "Single Number",
+      "slug": "single-number",
+      "problemName": "0136-single-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/single-number/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0136-single-number/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0136-single-number/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0136-single-number.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0136-single-number/0136-single-number.cpp",
+          "sha": "635973494ae3ea7eef044f5d641930b550367425",
+          "lastSyncedAt": "2026-12-11T18:19:07.892Z"
         }
       ]
     },
