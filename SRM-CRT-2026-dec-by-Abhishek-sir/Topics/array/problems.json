@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:06:41.393Z",
+  "updatedAt": "2026-12-11T18:06:54.306Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
           "lastSyncedAt": "2026-12-11T18:06:36.841Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "485",
+      "title": "Max Consecutive Ones",
+      "slug": "max-consecutive-ones",
+      "problemName": "0485-max-consecutive-ones",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/max-consecutive-ones/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0485-max-consecutive-ones/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0485-max-consecutive-ones/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0485-max-consecutive-ones.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0485-max-consecutive-ones/0485-max-consecutive-ones.java",
+          "sha": "be0c366920df8e41bd849cbec8987ad240d5af79",
+          "lastSyncedAt": "2026-12-11T18:06:54.306Z"
         }
       ]
     }
