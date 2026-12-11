@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-11T18:12:53.136Z",
+  "updatedAt": "2026-12-11T18:13:02.049Z",
   "problems": [
     {
       "frontendId": "392",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/0392-is-subsequence.java",
           "sha": "bfb368fb5f8367f565c19e64ade9101f474a1792",
           "lastSyncedAt": "2026-12-11T18:12:53.136Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "problemName": "0796-rotate-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0796-rotate-string.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/0796-rotate-string.java",
+          "sha": "40eff5c3754df7dc856040b6933fa56d572ab81f",
+          "lastSyncedAt": "2026-12-11T18:13:02.049Z"
         }
       ]
     }
