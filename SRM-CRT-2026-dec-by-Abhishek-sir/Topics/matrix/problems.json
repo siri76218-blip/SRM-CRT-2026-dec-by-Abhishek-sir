@@ -5,8 +5,28 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T18:17:26.268Z",
+  "updatedAt": "2026-12-11T18:18:17.482Z",
   "problems": [
+    {
+      "frontendId": "36",
+      "title": "Valid Sudoku",
+      "slug": "valid-sudoku",
+      "problemName": "0036-valid-sudoku",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-sudoku/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0036-valid-sudoku/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0036-valid-sudoku/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0036-valid-sudoku.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0036-valid-sudoku/0036-valid-sudoku.cpp",
+          "sha": "9fadf0f45a2eb9bdb6a549b67eeace732d8d8ad9",
+          "lastSyncedAt": "2026-12-11T18:18:17.482Z"
+        }
+      ]
+    },
     {
       "frontendId": "74",
       "title": "Search a 2D Matrix",
