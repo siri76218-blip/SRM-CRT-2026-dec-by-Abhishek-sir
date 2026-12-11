@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T18:06:45.524Z",
+  "updatedAt": "2026-12-11T18:06:59.516Z",
   "problems": [
     {
       "frontendId": "19",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "ce2014dab3568bd71bf273fdae89db3c6d665a6c",
           "lastSyncedAt": "2026-12-11T18:06:45.524Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "160",
+      "title": "Intersection of Two Linked Lists",
+      "slug": "intersection-of-two-linked-lists",
+      "problemName": "0160-intersection-of-two-linked-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-two-linked-lists/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0160-intersection-of-two-linked-lists/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0160-intersection-of-two-linked-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0160-intersection-of-two-linked-lists.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
+          "sha": "c4de57c0a5d6e8ab721eae8588537716a099560e",
+          "lastSyncedAt": "2026-12-11T18:06:59.516Z"
         }
       ]
     }
