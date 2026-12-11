@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:14:59.074Z",
+  "updatedAt": "2026-12-11T18:15:08.734Z",
   "problems": [
     {
       "frontendId": "1",
@@ -104,6 +104,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0169-majority-element/0169-majority-element.java",
           "sha": "ef6ce65882fc5b0f932cc6fb28c5cc2451bf4ef3",
           "lastSyncedAt": "2026-12-11T18:14:09.174Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0217-contains-duplicate/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "fd6bb64b18e68b4d1356e2e793b7b3eebc7eb2d8",
+          "lastSyncedAt": "2026-12-11T18:15:08.734Z"
         }
       ]
     },
