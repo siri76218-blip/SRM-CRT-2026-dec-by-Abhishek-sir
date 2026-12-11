@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sliding-window",
+    "name": "Sliding Window",
+    "tagId": "55821"
+  },
+  "updatedAt": "2026-12-11T18:13:10.904Z",
+  "problems": [
+    {
+      "frontendId": "904",
+      "title": "Fruit Into Baskets",
+      "slug": "fruit-into-baskets",
+      "problemName": "0904-fruit-into-baskets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/fruit-into-baskets/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0904-fruit-into-baskets.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0904-fruit-into-baskets/0904-fruit-into-baskets.java",
+          "sha": "47a664560af6ae20797bf0a83796a3573c96f047",
+          "lastSyncedAt": "2026-12-11T18:13:10.904Z"
+        }
+      ]
+    }
+  ]
+}
