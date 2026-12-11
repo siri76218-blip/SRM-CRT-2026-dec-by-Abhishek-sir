@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "recursion",
+    "name": "Recursion",
+    "tagId": "31"
+  },
+  "updatedAt": "2026-12-11T18:07:44.206Z",
+  "problems": [
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0206-reverse-linked-list/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0206-reverse-linked-list.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0206-reverse-linked-list/0206-reverse-linked-list.java",
+          "sha": "2bf9adc9b4ca358e4ce6597ba4ed30e23b7c29a3",
+          "lastSyncedAt": "2026-12-11T18:07:44.206Z"
+        }
+      ]
+    }
+  ]
+}
