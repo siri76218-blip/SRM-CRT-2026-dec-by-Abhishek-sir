@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:07:26.833Z",
+  "updatedAt": "2026-12-11T18:07:37.110Z",
   "problems": [
     {
       "frontendId": "19",
@@ -84,6 +84,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0160-intersection-of-two-linked-lists/0160-intersection-of-two-linked-lists.java",
           "sha": "c4de57c0a5d6e8ab721eae8588537716a099560e",
           "lastSyncedAt": "2026-12-11T18:06:59.516Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "876",
+      "title": "Middle of the Linked List",
+      "slug": "middle-of-the-linked-list",
+      "problemName": "0876-middle-of-the-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/middle-of-the-linked-list/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0876-middle-of-the-linked-list/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0876-middle-of-the-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0876-middle-of-the-linked-list.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0876-middle-of-the-linked-list/0876-middle-of-the-linked-list.java",
+          "sha": "1478d7bbec34cad84b9b16b0a095773ac1ceb626",
+          "lastSyncedAt": "2026-12-11T18:07:37.110Z"
         }
       ]
     },
