@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:12:20.728Z",
+  "updatedAt": "2026-12-11T18:12:25.842Z",
   "problems": [
     {
       "frontendId": "19",
@@ -143,7 +143,7 @@
           "filename": "2095-delete-the-middle-node-of-a-linked-list.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/2095-delete-the-middle-node-of-a-linked-list/2095-delete-the-middle-node-of-a-linked-list.java",
           "sha": "8bafff31365c9d2be2cb8e7454f0bcf4e2c191b0",
-          "lastSyncedAt": "2026-12-11T18:07:07.774Z"
+          "lastSyncedAt": "2026-12-11T18:12:25.842Z"
         }
       ]
     }
