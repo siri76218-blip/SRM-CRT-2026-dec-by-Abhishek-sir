@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:13:31.943Z",
+  "updatedAt": "2026-12-11T18:13:38.956Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
           "lastSyncedAt": "2026-12-11T18:12:04.657Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "128",
+      "title": "Longest Consecutive Sequence",
+      "slug": "longest-consecutive-sequence",
+      "problemName": "0128-longest-consecutive-sequence",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-consecutive-sequence/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0128-longest-consecutive-sequence/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0128-longest-consecutive-sequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0128-longest-consecutive-sequence.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
+          "sha": "b0f11dcf73af5e7c9833be9efeb2294bc00e1293",
+          "lastSyncedAt": "2026-12-11T18:13:38.956Z"
         }
       ]
     },
