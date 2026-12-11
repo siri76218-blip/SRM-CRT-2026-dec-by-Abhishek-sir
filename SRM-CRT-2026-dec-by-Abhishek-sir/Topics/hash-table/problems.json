@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-11T18:12:29.768Z",
+  "updatedAt": "2026-12-11T18:12:38.320Z",
   "problems": [
     {
       "frontendId": "1",
@@ -43,7 +43,7 @@
           "filename": "0141-linked-list-cycle.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0141-linked-list-cycle/0141-linked-list-cycle.java",
           "sha": "6b153b870b3173520c2bf4626f10f17481e79f7b",
-          "lastSyncedAt": "2026-12-11T18:07:26.833Z"
+          "lastSyncedAt": "2026-12-11T18:12:38.320Z"
         }
       ]
     },
