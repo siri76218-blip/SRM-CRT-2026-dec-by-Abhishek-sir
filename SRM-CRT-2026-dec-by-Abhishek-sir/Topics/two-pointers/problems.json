@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-11T18:18:09.867Z",
+  "updatedAt": "2026-12-11T18:18:52.639Z",
   "problems": [
     {
       "frontendId": "11",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "ce2014dab3568bd71bf273fdae89db3c6d665a6c",
           "lastSyncedAt": "2026-12-11T18:12:14.342Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "27",
+      "title": "Remove Element",
+      "slug": "remove-element",
+      "problemName": "0027-remove-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-element/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "0027-remove-element.cpp",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/0027-remove-element.cpp",
+          "sha": "ca66bdeb2b9f7721d33a640d58cc91d06d857d4c",
+          "lastSyncedAt": "2026-12-11T18:18:52.639Z"
         }
       ]
     },
