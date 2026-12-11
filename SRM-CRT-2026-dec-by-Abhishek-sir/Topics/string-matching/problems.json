@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string-matching",
+    "name": "String Matching",
+    "tagId": "61052"
+  },
+  "updatedAt": "2026-12-11T18:13:02.049Z",
+  "problems": [
+    {
+      "frontendId": "796",
+      "title": "Rotate String",
+      "slug": "rotate-string",
+      "problemName": "0796-rotate-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-string/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0796-rotate-string.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0796-rotate-string/0796-rotate-string.java",
+          "sha": "40eff5c3754df7dc856040b6933fa56d572ab81f",
+          "lastSyncedAt": "2026-12-11T18:13:02.049Z"
+        }
+      ]
+    }
+  ]
+}
