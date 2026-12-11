@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-11T18:12:45.259Z",
+  "updatedAt": "2026-12-11T18:12:49.196Z",
   "problems": [
     {
       "frontendId": "19",
@@ -103,7 +103,7 @@
           "filename": "0206-reverse-linked-list.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0206-reverse-linked-list/0206-reverse-linked-list.java",
           "sha": "2bf9adc9b4ca358e4ce6597ba4ed30e23b7c29a3",
-          "lastSyncedAt": "2026-12-11T18:07:44.206Z"
+          "lastSyncedAt": "2026-12-11T18:12:49.196Z"
         }
       ]
     },
