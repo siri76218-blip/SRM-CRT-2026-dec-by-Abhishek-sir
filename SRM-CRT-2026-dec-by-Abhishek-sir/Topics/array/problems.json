@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:13:49.357Z",
+  "updatedAt": "2026-12-11T18:14:09.174Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0128-longest-consecutive-sequence/0128-longest-consecutive-sequence.java",
           "sha": "b0f11dcf73af5e7c9833be9efeb2294bc00e1293",
           "lastSyncedAt": "2026-12-11T18:13:38.956Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "169",
+      "title": "Majority Element",
+      "slug": "majority-element",
+      "problemName": "0169-majority-element",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/majority-element/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0169-majority-element/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0169-majority-element/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0169-majority-element.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0169-majority-element/0169-majority-element.java",
+          "sha": "ef6ce65882fc5b0f932cc6fb28c5cc2451bf4ef3",
+          "lastSyncedAt": "2026-12-11T18:14:09.174Z"
         }
       ]
     },
