@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "dynamic-programming",
+    "name": "Dynamic Programming",
+    "tagId": "13"
+  },
+  "updatedAt": "2026-12-11T18:12:53.136Z",
+  "problems": [
+    {
+      "frontendId": "392",
+      "title": "Is Subsequence",
+      "slug": "is-subsequence",
+      "problemName": "0392-is-subsequence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/is-subsequence/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0392-is-subsequence.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0392-is-subsequence/0392-is-subsequence.java",
+          "sha": "bfb368fb5f8367f565c19e64ade9101f474a1792",
+          "lastSyncedAt": "2026-12-11T18:12:53.136Z"
+        }
+      ]
+    }
+  ]
+}
