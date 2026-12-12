@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 55 | 34 | 20 | 1 |
+| 56 | 34 | 21 | 1 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
-| 2026-12-12 | 2 |
+| 2026-12-12 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 69% |
-| Hash Table | 17 | 31% |
-| Two Pointers | 15 | 27% |
+| Array | 38 | 68% |
+| Hash Table | 17 | 30% |
+| Two Pointers | 16 | 29% |
 | Binary Search | 11 | 20% |
-| Linked List | 9 | 16% |
+| Linked List | 10 | 18% |
 | Sorting | 9 | 16% |
 | String | 7 | 13% |
 | Math | 6 | 11% |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
-| [Linked List](Topics/linked-list/) | 9 |
+| [Linked List](Topics/linked-list/) | 10 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 4 |
@@ -80,6 +80,6 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 7 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 15 |
+| [Two Pointers](Topics/two-pointers/) | 16 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
