@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 56 | 34 | 21 | 1 |
+| 57 | 35 | 21 | 1 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
-| 2026-12-12 | 3 |
+| 2026-12-12 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 68% |
+| Array | 38 | 67% |
 | Hash Table | 17 | 30% |
-| Two Pointers | 16 | 29% |
-| Binary Search | 11 | 20% |
+| Two Pointers | 16 | 28% |
+| Binary Search | 11 | 19% |
 | Linked List | 10 | 18% |
 | Sorting | 9 | 16% |
-| String | 7 | 13% |
+| String | 8 | 14% |
 | Math | 6 | 11% |
 | Matrix | 4 | 7% |
 | Prefix Sum | 4 | 7% |
@@ -76,8 +76,8 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 9 |
-| [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 7 |
+| [Stack](Topics/stack/) | 2 |
+| [String](Topics/string/) | 8 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 16 |
