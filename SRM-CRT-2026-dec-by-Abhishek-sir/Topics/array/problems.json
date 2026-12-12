@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T18:19:40.313Z",
+  "updatedAt": "2026-12-12T16:31:34.534Z",
   "problems": [
     {
       "frontendId": "1",
@@ -224,6 +224,14 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.cpp",
           "sha": "d5b1b15fb5e6f3d113f39d8b88302f329c505a06",
           "lastSyncedAt": "2026-12-11T18:18:59.943Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0121-best-time-to-buy-and-sell-stock.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
+          "sha": "671d72492a2a7414306811d0205036c96a21d28a",
+          "lastSyncedAt": "2026-12-12T16:31:34.534Z"
         }
       ]
     },
