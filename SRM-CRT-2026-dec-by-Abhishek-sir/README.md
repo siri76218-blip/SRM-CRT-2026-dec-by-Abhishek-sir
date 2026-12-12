@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 53 | 33 | 19 | 1 |
+| 54 | 34 | 19 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 5 days | 17 |
+| 4 days | 5 days | 18 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-03 | 1 |
 | 2026-08-04 | 2 |
 | 2026-08-18 | 4 |
 | 2026-08-19 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
+| 2026-12-12 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 72% |
-| Hash Table | 17 | 32% |
+| Array | 38 | 70% |
+| Hash Table | 17 | 31% |
 | Two Pointers | 15 | 28% |
-| Binary Search | 11 | 21% |
+| Binary Search | 11 | 20% |
 | Sorting | 9 | 17% |
-| Linked List | 7 | 13% |
+| Linked List | 8 | 15% |
 | String | 7 | 13% |
 | Math | 6 | 11% |
-| Matrix | 4 | 8% |
-| Prefix Sum | 4 | 8% |
+| Matrix | 4 | 7% |
+| Prefix Sum | 4 | 7% |
 
 ## Topics
 
@@ -66,13 +66,13 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
-| [Linked List](Topics/linked-list/) | 7 |
+| [Linked List](Topics/linked-list/) | 8 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 4 |
 | [Quickselect](Topics/quickselect/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 1 |
+| [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 3 |
 | [Sorting](Topics/sorting/) | 9 |
