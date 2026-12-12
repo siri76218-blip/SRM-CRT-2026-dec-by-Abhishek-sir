@@ -30,4 +30,12 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+## String
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+## Stack
+|  |
+| ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 <!---LeetCode Topics End-->
