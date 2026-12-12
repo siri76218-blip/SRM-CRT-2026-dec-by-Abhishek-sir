@@ -20,6 +20,7 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0021-merge-two-sorted-lists) |
+| [0092-reverse-linked-list-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0092-reverse-linked-list-ii) |
 ## Recursion
 |  |
 | ------- |
