@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-11T18:14:29.811Z",
+  "updatedAt": "2026-12-12T08:55:31.334Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "4c12a0d885c3c1e8963265e680d206a0e298ed1b",
           "lastSyncedAt": "2026-12-11T18:14:29.811Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1047",
+      "title": "Remove All Adjacent Duplicates In String",
+      "slug": "remove-all-adjacent-duplicates-in-string",
+      "problemName": "1047-remove-all-adjacent-duplicates-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1047-remove-all-adjacent-duplicates-in-string/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1047-remove-all-adjacent-duplicates-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1047-remove-all-adjacent-duplicates-in-string.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1047-remove-all-adjacent-duplicates-in-string/1047-remove-all-adjacent-duplicates-in-string.java",
+          "sha": "b1c919b56cf7560b5292e094d69f756ce6f44a75",
+          "lastSyncedAt": "2026-12-12T08:55:31.334Z"
         }
       ]
     }
