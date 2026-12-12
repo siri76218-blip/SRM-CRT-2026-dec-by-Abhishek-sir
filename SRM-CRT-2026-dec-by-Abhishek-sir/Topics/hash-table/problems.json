@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-12T17:01:11.042Z",
+  "updatedAt": "2026-12-12T17:04:24.522Z",
   "problems": [
     {
       "frontendId": "1",
@@ -163,7 +163,7 @@
           "filename": "0169-majority-element.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0169-majority-element/0169-majority-element.java",
           "sha": "ef6ce65882fc5b0f932cc6fb28c5cc2451bf4ef3",
-          "lastSyncedAt": "2026-12-11T18:14:09.174Z"
+          "lastSyncedAt": "2026-12-12T17:04:24.522Z"
         }
       ]
     },
