@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 54 | 34 | 19 | 1 |
+| 55 | 34 | 20 | 1 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-09 | 2 |
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
-| 2026-12-12 | 1 |
+| 2026-12-12 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 38 | 70% |
+| Array | 38 | 69% |
 | Hash Table | 17 | 31% |
-| Two Pointers | 15 | 28% |
+| Two Pointers | 15 | 27% |
 | Binary Search | 11 | 20% |
-| Sorting | 9 | 17% |
-| Linked List | 8 | 15% |
+| Linked List | 9 | 16% |
+| Sorting | 9 | 16% |
 | String | 7 | 13% |
 | Math | 6 | 11% |
 | Matrix | 4 | 7% |
@@ -66,7 +66,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 17 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
-| [Linked List](Topics/linked-list/) | 8 |
+| [Linked List](Topics/linked-list/) | 9 |
 | [Math](Topics/math/) | 6 |
 | [Matrix](Topics/matrix/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 4 |
