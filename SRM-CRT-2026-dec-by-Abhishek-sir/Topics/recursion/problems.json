@@ -5,8 +5,28 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-11T18:12:49.196Z",
+  "updatedAt": "2026-12-12T04:04:27.351Z",
   "problems": [
+    {
+      "frontendId": "21",
+      "title": "Merge Two Sorted Lists",
+      "slug": "merge-two-sorted-lists",
+      "problemName": "0021-merge-two-sorted-lists",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-two-sorted-lists/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0021-merge-two-sorted-lists/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0021-merge-two-sorted-lists/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0021-merge-two-sorted-lists.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
+          "sha": "f61e0f703a53d088fa1c7c98a0a252da4b6fba97",
+          "lastSyncedAt": "2026-12-12T04:04:27.351Z"
+        }
+      ]
+    },
     {
       "frontendId": "206",
       "title": "Reverse Linked List",
