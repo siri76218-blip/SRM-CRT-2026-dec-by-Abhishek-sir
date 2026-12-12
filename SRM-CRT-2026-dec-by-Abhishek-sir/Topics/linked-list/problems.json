@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-12-12T04:04:27.351Z",
+  "updatedAt": "2026-12-12T04:38:07.647Z",
   "problems": [
     {
       "frontendId": "19",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.java",
           "sha": "f61e0f703a53d088fa1c7c98a0a252da4b6fba97",
           "lastSyncedAt": "2026-12-12T04:04:27.351Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "92",
+      "title": "Reverse Linked List II",
+      "slug": "reverse-linked-list-ii",
+      "problemName": "0092-reverse-linked-list-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list-ii/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0092-reverse-linked-list-ii/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0092-reverse-linked-list-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0092-reverse-linked-list-ii.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0092-reverse-linked-list-ii/0092-reverse-linked-list-ii.java",
+          "sha": "ef853b65e0a800b4dc386d4931b5918e7f81c823",
+          "lastSyncedAt": "2026-12-12T04:38:07.647Z"
         }
       ]
     },
