@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-12T16:58:53.486Z",
+  "updatedAt": "2026-12-12T17:01:11.042Z",
   "problems": [
     {
       "frontendId": "238",
@@ -63,7 +63,7 @@
           "filename": "0560-subarray-sum-equals-k.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.java",
           "sha": "969d40b1768e3e2a58775d3166671e4b4212c34c",
-          "lastSyncedAt": "2026-12-12T16:58:53.486Z"
+          "lastSyncedAt": "2026-12-12T17:01:11.042Z"
         }
       ]
     },
