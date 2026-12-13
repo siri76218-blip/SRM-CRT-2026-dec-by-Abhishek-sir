@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T03:54:35.696Z",
+  "updatedAt": "2026-12-13T04:48:48.992Z",
   "problems": [
     {
       "frontendId": "1",
@@ -772,6 +772,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1672-richest-customer-wealth/1672-richest-customer-wealth.java",
           "sha": "8aad8a502b405068312da1137d383544fa50ca9e",
           "lastSyncedAt": "2026-12-11T18:17:26.268Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1749",
+      "title": "Maximum Absolute Sum of Any Subarray",
+      "slug": "maximum-absolute-sum-of-any-subarray",
+      "problemName": "1749-maximum-absolute-sum-of-any-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-absolute-sum-of-any-subarray/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1749-maximum-absolute-sum-of-any-subarray/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1749-maximum-absolute-sum-of-any-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1749-maximum-absolute-sum-of-any-subarray.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1749-maximum-absolute-sum-of-any-subarray/1749-maximum-absolute-sum-of-any-subarray.java",
+          "sha": "dba0e687755bb76254bdfc4b342d23be5df6fbb7",
+          "lastSyncedAt": "2026-12-13T04:48:48.992Z"
         }
       ]
     },
