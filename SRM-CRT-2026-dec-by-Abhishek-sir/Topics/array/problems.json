@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T04:48:48.992Z",
+  "updatedAt": "2026-12-13T06:02:44.508Z",
   "problems": [
     {
       "frontendId": "1",
@@ -692,6 +692,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1095-find-in-mountain-array/1095-find-in-mountain-array.java",
           "sha": "2a8a415d2f3ad366b20ef462a23c186267d18094",
           "lastSyncedAt": "2026-12-11T18:16:15.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1186",
+      "title": "Maximum Subarray Sum with One Deletion",
+      "slug": "maximum-subarray-sum-with-one-deletion",
+      "problemName": "1186-maximum-subarray-sum-with-one-deletion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray-sum-with-one-deletion/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1186-maximum-subarray-sum-with-one-deletion/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1186-maximum-subarray-sum-with-one-deletion/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1186-maximum-subarray-sum-with-one-deletion.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1186-maximum-subarray-sum-with-one-deletion/1186-maximum-subarray-sum-with-one-deletion.java",
+          "sha": "0b176e4bb99dc665914600c314c4549e8c363304",
+          "lastSyncedAt": "2026-12-13T06:02:44.508Z"
         }
       ]
     },
