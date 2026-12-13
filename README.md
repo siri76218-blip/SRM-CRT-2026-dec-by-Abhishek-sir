@@ -27,6 +27,7 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
@@ -63,6 +64,7 @@ y Java DSA practice and LeetCode solutions
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0125-valid-palindrome](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -116,4 +118,8 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0240-search-a-2d-matrix-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
