@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-13T06:02:44.508Z",
+  "updatedAt": "2026-12-13T10:07:09.600Z",
   "problems": [
     {
       "frontendId": "53",
@@ -52,6 +52,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "671d72492a2a7414306811d0205036c96a21d28a",
           "lastSyncedAt": "2026-12-12T16:31:34.534Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0152-maximum-product-subarray.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/0152-maximum-product-subarray.java",
+          "sha": "ecc6cde08486232cabbf722d0e2aac3390437a44",
+          "lastSyncedAt": "2026-12-13T10:07:09.600Z"
         }
       ]
     },
