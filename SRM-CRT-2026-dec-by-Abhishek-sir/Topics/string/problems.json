@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T08:55:31.334Z",
+  "updatedAt": "2026-12-13T16:51:14.347Z",
   "problems": [
     {
       "frontendId": "20",
@@ -83,7 +83,7 @@
           "filename": "0242-valid-anagram.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0242-valid-anagram/0242-valid-anagram.java",
           "sha": "ff7bee01144b8c3c9b5dd22437cff31ef5fb318f",
-          "lastSyncedAt": "2026-12-11T18:16:06.847Z"
+          "lastSyncedAt": "2026-12-13T16:51:14.347Z"
         }
       ]
     },
