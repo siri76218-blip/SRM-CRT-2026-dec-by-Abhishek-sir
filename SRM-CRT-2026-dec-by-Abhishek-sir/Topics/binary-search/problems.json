@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-13T08:19:29.035Z",
+  "updatedAt": "2026-12-13T10:19:26.791Z",
   "problems": [
     {
       "frontendId": "33",
@@ -104,6 +104,14 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.cpp",
           "sha": "e557b913f158dff1cf30244fe8c88b007b7c4a40",
           "lastSyncedAt": "2026-12-11T18:18:00.817Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
+          "sha": "f9441f9dd734aa13aed3e9fda5c906ef78ef551e",
+          "lastSyncedAt": "2026-12-13T10:19:26.791Z"
         }
       ]
     },
