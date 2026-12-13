@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 61 | 35 | 25 | 1 |
+| 62 | 35 | 26 | 1 |
 
 ## Activity
 
@@ -28,28 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
 | 2026-12-12 | 4 |
-| 2026-12-13 | 4 |
+| 2026-12-13 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 69% |
-| Hash Table | 17 | 28% |
-| Two Pointers | 17 | 28% |
+| Array | 43 | 69% |
+| Hash Table | 17 | 27% |
+| Two Pointers | 17 | 27% |
 | Binary Search | 11 | 18% |
 | Linked List | 10 | 16% |
 | Sorting | 9 | 15% |
 | String | 8 | 13% |
+| Dynamic Programming | 6 | 10% |
 | Math | 6 | 10% |
-| Dynamic Programming | 5 | 8% |
-| Matrix | 4 | 7% |
+| Matrix | 4 | 6% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 42 |
+| [Array](Topics/array/) | 43 |
 | [Binary Search](Topics/binary-search/) | 11 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Counting Sort](Topics/counting-sort/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 5 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 17 |
