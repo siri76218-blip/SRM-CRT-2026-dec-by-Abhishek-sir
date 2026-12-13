@@ -14,6 +14,7 @@ y Java DSA practice and LeetCode solutions
 | [0217-contains-duplicate](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0560-subarray-sum-equals-k) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Hash Table
 |  |
 | ------- |
@@ -53,6 +54,7 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Sorting
 |  |
 | ------- |
