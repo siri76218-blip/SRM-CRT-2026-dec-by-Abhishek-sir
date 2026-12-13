@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T09:50:36.553Z",
+  "updatedAt": "2026-12-13T10:07:09.600Z",
   "problems": [
     {
       "frontendId": "1",
@@ -320,6 +320,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0136-single-number/0136-single-number.cpp",
           "sha": "635973494ae3ea7eef044f5d641930b550367425",
           "lastSyncedAt": "2026-12-11T18:19:07.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "152",
+      "title": "Maximum Product Subarray",
+      "slug": "maximum-product-subarray",
+      "problemName": "0152-maximum-product-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-product-subarray/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0152-maximum-product-subarray.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/0152-maximum-product-subarray.java",
+          "sha": "ecc6cde08486232cabbf722d0e2aac3390437a44",
+          "lastSyncedAt": "2026-12-13T10:07:09.600Z"
         }
       ]
     },
