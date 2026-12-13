@@ -19,6 +19,7 @@ y Java DSA practice and LeetCode solutions
 | [0283-move-zeroes](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0560-subarray-sum-equals-k) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
+| [1539-kth-missing-positive-number](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1539-kth-missing-positive-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -31,6 +32,7 @@ y Java DSA practice and LeetCode solutions
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0033-search-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1539-kth-missing-positive-number](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1539-kth-missing-positive-number) |
 ## Linked List
 |  |
 | ------- |
