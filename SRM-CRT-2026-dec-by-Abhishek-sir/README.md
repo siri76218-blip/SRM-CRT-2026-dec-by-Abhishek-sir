@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 62 | 35 | 26 | 1 |
+| 63 | 36 | 26 | 1 |
 
 ## Activity
 
@@ -28,18 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 5 |
 | 2026-12-11 | 9 |
 | 2026-12-12 | 4 |
-| 2026-12-13 | 5 |
+| 2026-12-13 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 69% |
+| Array | 44 | 70% |
 | Hash Table | 17 | 27% |
 | Two Pointers | 17 | 27% |
-| Binary Search | 11 | 18% |
+| Binary Search | 12 | 19% |
 | Linked List | 10 | 16% |
-| Sorting | 9 | 15% |
+| Sorting | 9 | 14% |
 | String | 8 | 13% |
 | Dynamic Programming | 6 | 10% |
 | Math | 6 | 10% |
@@ -49,8 +49,8 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 43 |
-| [Binary Search](Topics/binary-search/) | 11 |
+| [Array](Topics/array/) | 44 |
+| [Binary Search](Topics/binary-search/) | 12 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
