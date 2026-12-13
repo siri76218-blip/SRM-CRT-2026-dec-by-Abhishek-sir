@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-13T14:41:12.069Z",
+  "updatedAt": "2026-12-13T15:04:51.648Z",
   "problems": [
     {
       "frontendId": "33",
@@ -152,6 +152,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0374-guess-number-higher-or-lower/0374-guess-number-higher-or-lower.java",
           "sha": "8f756d6da6ff56adbe82425d3bd7ef6d5687618e",
           "lastSyncedAt": "2026-12-11T18:17:01.119Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "540",
+      "title": "Single Element in a Sorted Array",
+      "slug": "single-element-in-a-sorted-array",
+      "problemName": "0540-single-element-in-a-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/single-element-in-a-sorted-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0540-single-element-in-a-sorted-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0540-single-element-in-a-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0540-single-element-in-a-sorted-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
+          "sha": "80ca8f9ba6c6218331aeb16decf056c1bea22038",
+          "lastSyncedAt": "2026-12-13T15:04:51.648Z"
         }
       ]
     },
