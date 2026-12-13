@@ -57,11 +57,13 @@ y Java DSA practice and LeetCode solutions
 | [0031-next-permutation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
+| [0125-valid-palindrome](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0283-move-zeroes) |
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Stack
