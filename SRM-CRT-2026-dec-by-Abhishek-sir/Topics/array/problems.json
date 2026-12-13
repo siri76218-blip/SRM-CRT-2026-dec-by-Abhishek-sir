@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T10:20:39.352Z",
+  "updatedAt": "2026-12-13T14:41:12.069Z",
   "problems": [
     {
       "frontendId": "1",
@@ -828,6 +828,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1365-how-many-numbers-are-smaller-than-the-current-number/1365-how-many-numbers-are-smaller-than-the-current-number.py",
           "sha": "6888e2bc1397eda40bcc21a4b001184fbdde85fc",
           "lastSyncedAt": "2026-12-11T18:19:40.313Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "problemName": "1539-kth-missing-positive-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1539-kth-missing-positive-number.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
+          "sha": "14ee81f0e5a7d2f20d769e8ce8136b30ca4e123d",
+          "lastSyncedAt": "2026-12-13T14:41:12.069Z"
         }
       ]
     },
