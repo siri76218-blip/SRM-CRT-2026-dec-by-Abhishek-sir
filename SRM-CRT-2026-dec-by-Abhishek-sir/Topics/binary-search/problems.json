@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-13T10:20:39.352Z",
+  "updatedAt": "2026-12-13T14:41:12.069Z",
   "problems": [
     {
       "frontendId": "33",
@@ -232,6 +232,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1095-find-in-mountain-array/1095-find-in-mountain-array.java",
           "sha": "2a8a415d2f3ad366b20ef462a23c186267d18094",
           "lastSyncedAt": "2026-12-11T18:16:15.995Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1539",
+      "title": "Kth Missing Positive Number",
+      "slug": "kth-missing-positive-number",
+      "problemName": "1539-kth-missing-positive-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-missing-positive-number/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1539-kth-missing-positive-number.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/1539-kth-missing-positive-number/1539-kth-missing-positive-number.java",
+          "sha": "14ee81f0e5a7d2f20d769e8ce8136b30ca4e123d",
+          "lastSyncedAt": "2026-12-13T14:41:12.069Z"
         }
       ]
     }
