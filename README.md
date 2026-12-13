@@ -7,6 +7,7 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
@@ -40,6 +41,7 @@ y Java DSA practice and LeetCode solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0011-container-with-most-water) |
 | [0031-next-permutation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
@@ -87,4 +89,8 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
