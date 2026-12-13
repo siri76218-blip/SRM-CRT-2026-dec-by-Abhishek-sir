@@ -5,7 +5,7 @@
     "name": "Matrix",
     "tagId": "61053"
   },
-  "updatedAt": "2026-12-11T18:19:26.269Z",
+  "updatedAt": "2026-12-13T16:07:53.824Z",
   "problems": [
     {
       "frontendId": "36",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0074-search-a-2d-matrix/0074-search-a-2d-matrix.java",
           "sha": "26e5e98276ecdc52400fd1ec502629da9b0a8723",
           "lastSyncedAt": "2026-12-11T18:17:08.531Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "240",
+      "title": "Search a 2D Matrix II",
+      "slug": "search-a-2d-matrix-ii",
+      "problemName": "0240-search-a-2d-matrix-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/search-a-2d-matrix-ii/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0240-search-a-2d-matrix-ii/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0240-search-a-2d-matrix-ii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0240-search-a-2d-matrix-ii.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0240-search-a-2d-matrix-ii/0240-search-a-2d-matrix-ii.java",
+          "sha": "7825c3f326ebc434cb83a4bb1dd0b8afeb040cd0",
+          "lastSyncedAt": "2026-12-13T16:07:53.824Z"
         }
       ]
     },
