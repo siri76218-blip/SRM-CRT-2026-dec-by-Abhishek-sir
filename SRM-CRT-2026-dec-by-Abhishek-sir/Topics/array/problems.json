@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T06:02:44.508Z",
+  "updatedAt": "2026-12-13T07:54:52.487Z",
   "problems": [
     {
       "frontendId": "1",
@@ -64,6 +64,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0027-remove-element/0027-remove-element.cpp",
           "sha": "ca66bdeb2b9f7721d33a640d58cc91d06d857d4c",
           "lastSyncedAt": "2026-12-11T18:18:52.639Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "31",
+      "title": "Next Permutation",
+      "slug": "next-permutation",
+      "problemName": "0031-next-permutation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/next-permutation/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0031-next-permutation/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0031-next-permutation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0031-next-permutation.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0031-next-permutation/0031-next-permutation.java",
+          "sha": "63bb0f6a208efac9248ac7063296f3afd91ee837",
+          "lastSyncedAt": "2026-12-13T07:54:52.487Z"
         }
       ]
     },
