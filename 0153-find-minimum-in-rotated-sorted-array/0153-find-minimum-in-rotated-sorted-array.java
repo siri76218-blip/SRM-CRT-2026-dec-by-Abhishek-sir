@@ -1,7 +1,6 @@
 
 class Solution {
     public int findMin(int[] nums) {
-        int min=nums[0];
         int l=0;
         int r=nums.length-1;
 
