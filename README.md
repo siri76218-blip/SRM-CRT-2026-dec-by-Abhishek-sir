@@ -29,6 +29,7 @@ y Java DSA practice and LeetCode solutions
 | [0001-two-sum](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0560-subarray-sum-equals-k) |
 ## Binary Search
 |  |
@@ -61,6 +62,7 @@ y Java DSA practice and LeetCode solutions
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Stack
 |  |
@@ -78,6 +80,7 @@ y Java DSA practice and LeetCode solutions
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0242-valid-anagram) |
 ## Prefix Sum
 |  |
 | ------- |
