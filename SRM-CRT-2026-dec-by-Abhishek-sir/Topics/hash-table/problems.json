@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-13T16:51:14.347Z",
+  "updatedAt": "2026-12-13T18:34:10.368Z",
   "problems": [
     {
       "frontendId": "1",
@@ -24,6 +24,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0001-two-sum/0001-two-sum.java",
           "sha": "d6a074fa3a9fdb5573c92636e1b6a74baf699af1",
           "lastSyncedAt": "2026-12-11T18:12:09.875Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "slug": "longest-substring-without-repeating-characters",
+      "problemName": "0003-longest-substring-without-repeating-characters",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-substring-without-repeating-characters/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0003-longest-substring-without-repeating-characters/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0003-longest-substring-without-repeating-characters/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0003-longest-substring-without-repeating-characters.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.java",
+          "sha": "d49bca1673c84e00a69ddb12a38e30e991c5ffb7",
+          "lastSyncedAt": "2026-12-13T18:34:10.368Z"
         }
       ]
     },
