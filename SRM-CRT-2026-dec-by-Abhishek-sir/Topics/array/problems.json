@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-12T17:34:19.746Z",
+  "updatedAt": "2026-12-13T03:54:35.696Z",
   "problems": [
     {
       "frontendId": "1",
@@ -144,6 +144,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0049-group-anagrams/0049-group-anagrams.java",
           "sha": "2bb4935acf93fa9a787aca15583ff67af176a4d6",
           "lastSyncedAt": "2026-12-11T18:15:55.827Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "53",
+      "title": "Maximum Subarray",
+      "slug": "maximum-subarray",
+      "problemName": "0053-maximum-subarray",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-subarray/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0053-maximum-subarray/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0053-maximum-subarray/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0053-maximum-subarray.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0053-maximum-subarray/0053-maximum-subarray.java",
+          "sha": "c9bdbebe600134a49b93345a2916edf3519bb3be",
+          "lastSyncedAt": "2026-12-13T03:54:35.696Z"
         }
       ]
     },
