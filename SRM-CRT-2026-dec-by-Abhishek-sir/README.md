@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 66 | 36 | 29 | 1 |
+| 67 | 36 | 30 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 5 days | 5 days | 19 |
+| 6 days | 6 days | 20 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-18 | 4 |
 | 2026-08-19 | 2 |
 | 2026-08-20 | 4 |
 | 2026-08-21 | 2 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 9 |
 | 2026-12-12 | 4 |
 | 2026-12-13 | 9 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 47 | 71% |
-| Hash Table | 17 | 26% |
-| Two Pointers | 17 | 26% |
-| Binary Search | 15 | 23% |
+| Array | 47 | 70% |
+| Hash Table | 18 | 27% |
+| Two Pointers | 17 | 25% |
+| Binary Search | 15 | 22% |
 | Linked List | 10 | 15% |
-| Sorting | 9 | 14% |
-| String | 8 | 12% |
+| Sorting | 9 | 13% |
+| String | 9 | 13% |
 | Dynamic Programming | 6 | 9% |
 | Math | 6 | 9% |
-| Matrix | 5 | 8% |
+| Matrix | 5 | 7% |
 
 ## Topics
 
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 17 |
+| [Hash Table](Topics/hash-table/) | 18 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 1 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Linked List](Topics/linked-list/) | 10 |
@@ -74,10 +74,10 @@ Contains topicwise list of solved problems.
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Simulation](Topics/simulation/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 9 |
 | [Stack](Topics/stack/) | 2 |
-| [String](Topics/string/) | 8 |
+| [String](Topics/string/) | 9 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 17 |
