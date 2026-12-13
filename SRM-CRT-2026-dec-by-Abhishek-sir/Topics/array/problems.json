@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T16:09:28.376Z",
+  "updatedAt": "2026-12-13T18:42:27.345Z",
   "problems": [
     {
       "frontendId": "1",
@@ -171,7 +171,7 @@
           "filename": "0049-group-anagrams.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0049-group-anagrams/0049-group-anagrams.java",
           "sha": "2bb4935acf93fa9a787aca15583ff67af176a4d6",
-          "lastSyncedAt": "2026-12-11T18:15:55.827Z"
+          "lastSyncedAt": "2026-12-13T18:42:27.345Z"
         }
       ]
     },
