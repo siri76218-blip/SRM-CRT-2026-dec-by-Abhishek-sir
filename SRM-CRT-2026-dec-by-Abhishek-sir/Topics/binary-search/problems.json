@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-11T18:18:00.817Z",
+  "updatedAt": "2026-12-13T08:19:29.035Z",
   "problems": [
     {
       "frontendId": "33",
@@ -23,7 +23,7 @@
           "filename": "0033-search-in-rotated-sorted-array.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0033-search-in-rotated-sorted-array/0033-search-in-rotated-sorted-array.java",
           "sha": "fb940bdedb1b7dffae0d468de04b02a246561586",
-          "lastSyncedAt": "2026-12-11T18:12:04.657Z"
+          "lastSyncedAt": "2026-12-13T08:19:29.035Z"
         }
       ]
     },
