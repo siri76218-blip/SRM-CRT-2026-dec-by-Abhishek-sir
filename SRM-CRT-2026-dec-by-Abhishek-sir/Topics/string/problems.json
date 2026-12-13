@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T16:51:14.347Z",
+  "updatedAt": "2026-12-13T18:13:44.506Z",
   "problems": [
     {
       "frontendId": "20",
@@ -64,6 +64,14 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0125-valid-palindrome/0125-valid-palindrome.cpp",
           "sha": "44d5da311a44a7e25942b51bf2ca1ef4e79e67bd",
           "lastSyncedAt": "2026-12-11T18:18:09.867Z"
+        },
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0125-valid-palindrome.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0125-valid-palindrome/0125-valid-palindrome.java",
+          "sha": "9ffddc74e5f9af18072e4dd3fc563b382dcd6234",
+          "lastSyncedAt": "2026-12-13T18:13:44.506Z"
         }
       ]
     },
