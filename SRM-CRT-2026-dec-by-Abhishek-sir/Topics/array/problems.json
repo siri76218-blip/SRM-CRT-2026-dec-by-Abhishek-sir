@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T15:04:51.648Z",
+  "updatedAt": "2026-12-13T15:22:20.336Z",
   "problems": [
     {
       "frontendId": "1",
@@ -340,6 +340,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0152-maximum-product-subarray/0152-maximum-product-subarray.java",
           "sha": "ecc6cde08486232cabbf722d0e2aac3390437a44",
           "lastSyncedAt": "2026-12-13T10:07:09.600Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "153",
+      "title": "Find Minimum in Rotated Sorted Array",
+      "slug": "find-minimum-in-rotated-sorted-array",
+      "problemName": "0153-find-minimum-in-rotated-sorted-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0153-find-minimum-in-rotated-sorted-array/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0153-find-minimum-in-rotated-sorted-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0153-find-minimum-in-rotated-sorted-array.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0153-find-minimum-in-rotated-sorted-array/0153-find-minimum-in-rotated-sorted-array.java",
+          "sha": "74a6c3d4b5cfeefda15792523b21686dcc9dcb2f",
+          "lastSyncedAt": "2026-12-13T15:22:20.336Z"
         }
       ]
     },
