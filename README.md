@@ -13,6 +13,7 @@ y Java DSA practice and LeetCode solutions
 | [0049-group-anagrams](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -74,6 +75,7 @@ y Java DSA practice and LeetCode solutions
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Dynamic Programming
 |  |
@@ -126,4 +128,8 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0003-longest-substring-without-repeating-characters) |
+## Math
+|  |
+| ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0150-evaluate-reverse-polish-notation) |
 <!---LeetCode Topics End-->
