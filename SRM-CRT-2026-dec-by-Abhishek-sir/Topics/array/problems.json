@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-13T18:42:27.345Z",
+  "updatedAt": "2026-12-14T04:01:10.534Z",
   "problems": [
     {
       "frontendId": "1",
@@ -320,6 +320,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0136-single-number/0136-single-number.cpp",
           "sha": "635973494ae3ea7eef044f5d641930b550367425",
           "lastSyncedAt": "2026-12-11T18:19:07.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "150",
+      "title": "Evaluate Reverse Polish Notation",
+      "slug": "evaluate-reverse-polish-notation",
+      "problemName": "0150-evaluate-reverse-polish-notation",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/evaluate-reverse-polish-notation/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0150-evaluate-reverse-polish-notation/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0150-evaluate-reverse-polish-notation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0150-evaluate-reverse-polish-notation.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0150-evaluate-reverse-polish-notation/0150-evaluate-reverse-polish-notation.java",
+          "sha": "76773114ef0c583c3891de4706de913089d49497",
+          "lastSyncedAt": "2026-12-14T04:01:10.534Z"
         }
       ]
     },
