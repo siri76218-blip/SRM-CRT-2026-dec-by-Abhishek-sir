@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-13T16:09:28.376Z",
+  "updatedAt": "2026-12-15T17:34:51.838Z",
   "problems": [
     {
       "frontendId": "33",
@@ -211,7 +211,7 @@
           "filename": "0540-single-element-in-a-sorted-array.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0540-single-element-in-a-sorted-array/0540-single-element-in-a-sorted-array.java",
           "sha": "80ca8f9ba6c6218331aeb16decf056c1bea22038",
-          "lastSyncedAt": "2026-12-13T15:04:51.648Z"
+          "lastSyncedAt": "2026-12-15T17:34:51.838Z"
         }
       ]
     },
