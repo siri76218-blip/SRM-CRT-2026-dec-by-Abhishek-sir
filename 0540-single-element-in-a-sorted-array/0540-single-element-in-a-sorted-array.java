@@ -1,18 +1,23 @@
 class Solution {
     public int singleNonDuplicate(int[] nums) {
-        HashMap<Integer,Integer> map=new HashMap<>();
-        for(int i=0;i<nums.length;i++){
-            
-           map.put(nums[i],map.getOrDefault(nums[i],0)+1);
-        }
-        int j=0;
-        while(j < nums.length){
-            if(map.get(nums[j])!=2){
-                break;
+        int l = 0;
+        int r = nums.length - 1;
+
+        while (l < r) {
+            int mid = l + (r - l) / 2;
+
+            if (mid % 2 == 1) {
+                mid--;
             }
-            j++;
+
+            if (nums[mid] == nums[mid + 1]) {
+                l = mid + 2;
+            }
+            else {
+                r = mid;
+            }
         }
-        return nums[j];
-        
+
+        return nums[l];
     }
 }
