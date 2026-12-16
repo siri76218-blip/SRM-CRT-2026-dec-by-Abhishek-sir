@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-15T17:39:48.347Z",
+  "updatedAt": "2026-12-16T03:49:56.589Z",
   "problems": [
     {
       "frontendId": "1",
@@ -232,6 +232,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0075-sort-colors/0075-sort-colors.java",
           "sha": "3da19d526c3970dd5df5222f64acf3bd206f260d",
           "lastSyncedAt": "2026-12-12T17:34:19.746Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0078-subsets/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0078-subsets.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0078-subsets/0078-subsets.java",
+          "sha": "cc08d1a44cd4e96375bfc7ff5ca4ba4022b3254e",
+          "lastSyncedAt": "2026-12-16T03:49:56.589Z"
         }
       ]
     },
