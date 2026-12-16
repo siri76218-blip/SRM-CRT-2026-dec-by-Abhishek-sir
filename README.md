@@ -13,6 +13,7 @@ y Java DSA practice and LeetCode solutions
 | [0049-group-anagrams](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0152-maximum-product-subarray) |
@@ -137,8 +138,10 @@ y Java DSA practice and LeetCode solutions
 |  |
 | ------- |
 | [0078-subsets](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/siri76218-blip/SRM-CRT-2026-dec-by-Abhishek-sir/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
