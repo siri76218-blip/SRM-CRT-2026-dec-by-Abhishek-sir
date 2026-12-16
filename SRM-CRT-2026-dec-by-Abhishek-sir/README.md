@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 68 | 36 | 31 | 1 |
+| 69 | 36 | 32 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 6 days | 20 |
+| 1 days | 6 days | 21 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-19 | 2 |
 | 2026-08-20 | 4 |
 | 2026-08-21 | 2 |
 | 2026-08-22 | 3 |
@@ -29,16 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 4 |
 | 2026-12-13 | 9 |
 | 2026-12-14 | 2 |
+| 2026-12-16 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 48 | 71% |
+| Array | 49 | 71% |
 | Hash Table | 18 | 26% |
 | Two Pointers | 17 | 25% |
 | Binary Search | 15 | 22% |
-| Linked List | 10 | 15% |
+| Linked List | 10 | 14% |
 | Sorting | 9 | 13% |
 | String | 9 | 13% |
 | Math | 7 | 10% |
@@ -49,9 +49,10 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 48 |
+| [Array](Topics/array/) | 49 |
+| [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 15 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
