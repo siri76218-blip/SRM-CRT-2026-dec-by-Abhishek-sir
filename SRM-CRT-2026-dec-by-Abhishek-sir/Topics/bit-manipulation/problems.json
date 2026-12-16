@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-16T03:49:56.589Z",
+  "updatedAt": "2026-12-16T04:35:59.525Z",
   "problems": [
     {
       "frontendId": "78",
@@ -23,7 +23,7 @@
           "filename": "0078-subsets.java",
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0078-subsets/0078-subsets.java",
           "sha": "cc08d1a44cd4e96375bfc7ff5ca4ba4022b3254e",
-          "lastSyncedAt": "2026-12-16T03:49:56.589Z"
+          "lastSyncedAt": "2026-12-16T04:35:59.525Z"
         }
       ]
     },
