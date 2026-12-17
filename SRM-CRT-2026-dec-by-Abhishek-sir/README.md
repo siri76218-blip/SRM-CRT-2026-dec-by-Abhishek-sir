@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 36 | 32 | 1 |
+| 70 | 37 | 32 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 6 days | 21 |
+| 2 days | 6 days | 22 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-08-20 | 4 |
 | 2026-08-21 | 2 |
 | 2026-08-22 | 3 |
 | 2026-09-24 | 1 |
@@ -29,15 +28,16 @@ Contains topicwise list of solved problems.
 | 2026-12-13 | 9 |
 | 2026-12-14 | 2 |
 | 2026-12-16 | 1 |
+| 2026-12-17 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 49 | 71% |
+| Array | 49 | 70% |
 | Hash Table | 18 | 26% |
-| Two Pointers | 17 | 25% |
-| Binary Search | 15 | 22% |
+| Two Pointers | 17 | 24% |
+| Binary Search | 15 | 21% |
 | Linked List | 10 | 14% |
 | Sorting | 9 | 13% |
 | String | 9 | 13% |
@@ -52,13 +52,16 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 49 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 15 |
+| [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Breadth-First Search](Topics/breadth-first-search/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 2 |
 | [Counting Sort](Topics/counting-sort/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
@@ -81,6 +84,7 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 9 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Ternary Search](Topics/ternary-search/) | 2 |
+| [Tree](Topics/tree/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 17 |
 | [Union-Find](Topics/union-find/) | 1 |
 <!---LeetHub Summary End-->
