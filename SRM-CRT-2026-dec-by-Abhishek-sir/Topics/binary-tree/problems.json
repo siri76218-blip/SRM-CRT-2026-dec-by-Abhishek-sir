@@ -5,8 +5,28 @@
     "name": "Binary Tree",
     "tagId": "61057"
   },
-  "updatedAt": "2026-12-17T04:48:48.310Z",
+  "updatedAt": "2026-12-17T05:34:19.693Z",
   "problems": [
+    {
+      "frontendId": "101",
+      "title": "Symmetric Tree",
+      "slug": "symmetric-tree",
+      "problemName": "0101-symmetric-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/symmetric-tree/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0101-symmetric-tree/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0101-symmetric-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0101-symmetric-tree.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0101-symmetric-tree/0101-symmetric-tree.java",
+          "sha": "33a37ce80cb641df9a4b9162789a32eb32c3b415",
+          "lastSyncedAt": "2026-12-17T05:34:19.693Z"
+        }
+      ]
+    },
     {
       "frontendId": "104",
       "title": "Maximum Depth of Binary Tree",
