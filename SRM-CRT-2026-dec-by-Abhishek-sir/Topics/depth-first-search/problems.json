@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-17T05:34:19.693Z",
+  "updatedAt": "2026-12-17T06:12:39.132Z",
   "problems": [
     {
       "frontendId": "101",
@@ -44,6 +44,26 @@
           "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0104-maximum-depth-of-binary-tree/0104-maximum-depth-of-binary-tree.java",
           "sha": "363b6b657f0cfbbb7cb417e19a78d48b275f9a84",
           "lastSyncedAt": "2026-12-17T04:48:48.310Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "110",
+      "title": "Balanced Binary Tree",
+      "slug": "balanced-binary-tree",
+      "problemName": "0110-balanced-binary-tree",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/balanced-binary-tree/",
+      "folderPath": "SRM-CRT-2026-dec-by-Abhishek-sir/0110-balanced-binary-tree/",
+      "readmePath": "SRM-CRT-2026-dec-by-Abhishek-sir/0110-balanced-binary-tree/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0110-balanced-binary-tree.java",
+          "path": "SRM-CRT-2026-dec-by-Abhishek-sir/0110-balanced-binary-tree/0110-balanced-binary-tree.java",
+          "sha": "d0b9d4c8eafb7d7ef884a9d3432fc2638bb49e00",
+          "lastSyncedAt": "2026-12-17T06:12:39.132Z"
         }
       ]
     }
